@@ -1,0 +1,23 @@
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\bin\Debug\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện.exe.config
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\bin\Debug\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện.exe
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\bin\Debug\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện.pdb
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\obj\Debug\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện.csproj.AssemblyReference.cache
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\obj\Debug\ĐỒ_ÁN_Xây_dựng_ứng_dụng_Quản_lý_sách__tài_liệu_thư_viện.Form1.resources
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\obj\Debug\ĐỒ_ÁN_Xây_dựng_ứng_dụng_Quản_lý_sách__tài_liệu_thư_viện.Properties.Resources.resources
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\obj\Debug\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện.csproj.GenerateResource.cache
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\obj\Debug\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện.csproj.CoreCompileInputs.cache
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\obj\Debug\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện.exe
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\obj\Debug\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện.pdb
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\obj\Debug\ĐỒ_ÁN_Xây_dựng_ứng_dụng_Quản_lý_sách__tài_liệu_thư_viện.Form2.resources
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\obj\Debug\ĐỒ_ÁN_Xây_dựng_ứng_dụng_Quản_lý_sách__tài_liệu_thư_viện.From3.resources
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\obj\Debug\ĐỒ_ÁN_Xây_dựng_ứng_dụng_Quản_lý_sách__tài_liệu_thư_viện.Form4.resources
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\obj\Debug\ĐỒ_ÁN_Xây_dựng_ứng_dụng_Quản_lý_sách__tài_liệu_thư_viện.Form5.resources
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\obj\Debug\ĐỒ_ÁN_Xây_dựng_ứng_dụng_Quản_lý_sách__tài_liệu_thư_viện.UserControl1.resources
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\obj\Debug\ĐỒ_ÁN_Xây_dựng_ứng_dụng_Quản_lý_sách__tài_liệu_thư_viện.Form6.resources
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\obj\Debug\ĐỒ_ÁN_Xây_dựng_ứng_dụng_Quản_lý_sách__tài_liệu_thư_viện.Form7.resources
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\obj\Debug\ĐỒ_ÁN_Xây_dựng_ứng_dụng_Quản_lý_sách__tài_liệu_thư_viện.Form8.resources
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\bin\Debug\EntityFramework.dll
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\bin\Debug\EntityFramework.xml
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\anhsu\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\ĐỒ ÁN Xây dựng ứng dụng Quản lý sách, tài liệu thư viện\obj\Debug\__ _N X_.49407188.Up2Date

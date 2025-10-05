@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="QuanLyThuVienModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="QuanLyDocGia">
+    <Key>
+      <PropertyRef Name="MaDocGia" />
+    </Key>
+    <Property Name="MaDocGia" Type="String" MaxLength="10" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="TenDocGia" Type="String" MaxLength="15" FixedLength="false" Unicode="true" />
+    <Property Name="NamSinh" Type="String" MaxLength="15" FixedLength="false" Unicode="true" />
+    <Property Name="DiaChi" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="SoDienThoai" Type="String" MaxLength="10" FixedLength="false" Unicode="true" />
+    <Property Name="SoCMT" Type="String" MaxLength="10" FixedLength="false" Unicode="true" />
+    <Property Name="HanThe" Type="String" MaxLength="15" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="QuanLyMuonTras" Relationship="Self.FK_QuanLyMuonTra_MaDocGia" FromRole="QuanLyDocGia" ToRole="QuanLyMuonTra" />
+    <NavigationProperty Name="ThongKes" Relationship="Self.FK_ThongKe_MaDocGia" FromRole="QuanLyDocGia" ToRole="ThongKe" />
+  </EntityType>
+  <EntityType Name="QuanLyKhoSach">
+    <Key>
+      <PropertyRef Name="MaSach" />
+    </Key>
+    <Property Name="MaSach" Type="String" MaxLength="10" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="TenSach" Type="String" MaxLength="15" FixedLength="false" Unicode="true" />
+    <Property Name="TacGia" Type="String" MaxLength="12" FixedLength="false" Unicode="true" />
+    <Property Name="TheLoai" Type="String" MaxLength="13" FixedLength="false" Unicode="true" />
+    <Property Name="NgonNgu" Type="String" MaxLength="14" FixedLength="false" Unicode="true" />
+    <Property Name="NgayNhap" Type="DateTime" Precision="3" />
+    <Property Name="GiaBia" Type="Double" />
+    <Property Name="NhaXuatBan" Type="String" MaxLength="16" FixedLength="false" Unicode="true" />
+    <Property Name="SoLuong" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="ChoPhepMuon" Type="String" MaxLength="5" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="QuanLyMuonTras" Relationship="Self.FK_QuanLyMuonTra_MaSach" FromRole="QuanLyKhoSach" ToRole="QuanLyMuonTra" />
+    <NavigationProperty Name="ThongKes" Relationship="Self.FK_ThongKe_MaSach" FromRole="QuanLyKhoSach" ToRole="ThongKe" />
+  </EntityType>
+  <EntityType Name="QuanLyMuonTra">
+    <Key>
+      <PropertyRef Name="MaSach" />
+      <PropertyRef Name="MaDocGia" />
+      <PropertyRef Name="MaTheMuon" />
+    </Key>
+    <Property Name="MaSach" Type="String" MaxLength="10" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="MaDocGia" Type="String" MaxLength="10" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="MaTheMuon" Type="String" MaxLength="10" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="NamSinh" Type="String" MaxLength="15" FixedLength="false" Unicode="true" />
+    <Property Name="DiaChi" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="NgayMuon" Type="String" MaxLength="15" FixedLength="false" Unicode="true" />
+    <Property Name="NgayTra" Type="String" MaxLength="15" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="QuanLyDocGia" Relationship="Self.FK_QuanLyMuonTra_MaDocGia" FromRole="QuanLyMuonTra" ToRole="QuanLyDocGia" />
+    <NavigationProperty Name="QuanLyKhoSach" Relationship="Self.FK_QuanLyMuonTra_MaSach" FromRole="QuanLyMuonTra" ToRole="QuanLyKhoSach" />
+  </EntityType>
+  <EntityType Name="ThongKe">
+    <Key>
+      <PropertyRef Name="MaSach" />
+      <PropertyRef Name="MaDocGia" />
+      <PropertyRef Name="MaDonHang" />
+    </Key>
+    <Property Name="MaSach" Type="String" MaxLength="10" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="MaDocGia" Type="String" MaxLength="10" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="TenDocGia" Type="String" MaxLength="15" FixedLength="false" Unicode="true" />
+    <Property Name="MaDonHang" Type="String" MaxLength="10" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="SoLuongTonKho" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="TienLai" Type="Double" />
+    <NavigationProperty Name="QuanLyDocGia" Relationship="Self.FK_ThongKe_MaDocGia" FromRole="ThongKe" ToRole="QuanLyDocGia" />
+    <NavigationProperty Name="QuanLyKhoSach" Relationship="Self.FK_ThongKe_MaSach" FromRole="ThongKe" ToRole="QuanLyKhoSach" />
+  </EntityType>
+  <Association Name="FK_QuanLyMuonTra_MaDocGia">
+    <End Role="QuanLyDocGia" Type="Self.QuanLyDocGia" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="QuanLyMuonTra" Type="Self.QuanLyMuonTra" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="QuanLyDocGia">
+        <PropertyRef Name="MaDocGia" />
+      </Principal>
+      <Dependent Role="QuanLyMuonTra">
+        <PropertyRef Name="MaDocGia" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ThongKe_MaDocGia">
+    <End Role="QuanLyDocGia" Type="Self.QuanLyDocGia" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="ThongKe" Type="Self.ThongKe" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="QuanLyDocGia">
+        <PropertyRef Name="MaDocGia" />
+      </Principal>
+      <Dependent Role="ThongKe">
+        <PropertyRef Name="MaDocGia" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_QuanLyMuonTra_MaSach">
+    <End Role="QuanLyKhoSach" Type="Self.QuanLyKhoSach" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="QuanLyMuonTra" Type="Self.QuanLyMuonTra" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="QuanLyKhoSach">
+        <PropertyRef Name="MaSach" />
+      </Principal>
+      <Dependent Role="QuanLyMuonTra">
+        <PropertyRef Name="MaSach" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ThongKe_MaSach">
+    <End Role="QuanLyKhoSach" Type="Self.QuanLyKhoSach" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="ThongKe" Type="Self.ThongKe" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="QuanLyKhoSach">
+        <PropertyRef Name="MaSach" />
+      </Principal>
+      <Dependent Role="ThongKe">
+        <PropertyRef Name="MaSach" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="QuanLyThuVienEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="QuanLyDocGias" EntityType="Self.QuanLyDocGia" />
+    <EntitySet Name="QuanLyKhoSaches" EntityType="Self.QuanLyKhoSach" />
+    <EntitySet Name="QuanLyMuonTras" EntityType="Self.QuanLyMuonTra" />
+    <EntitySet Name="ThongKes" EntityType="Self.ThongKe" />
+    <AssociationSet Name="FK_QuanLyMuonTra_MaDocGia" Association="Self.FK_QuanLyMuonTra_MaDocGia">
+      <End Role="QuanLyDocGia" EntitySet="QuanLyDocGias" />
+      <End Role="QuanLyMuonTra" EntitySet="QuanLyMuonTras" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ThongKe_MaDocGia" Association="Self.FK_ThongKe_MaDocGia">
+      <End Role="QuanLyDocGia" EntitySet="QuanLyDocGias" />
+      <End Role="ThongKe" EntitySet="ThongKes" />
+    </AssociationSet>
+    <AssociationSet Name="FK_QuanLyMuonTra_MaSach" Association="Self.FK_QuanLyMuonTra_MaSach">
+      <End Role="QuanLyKhoSach" EntitySet="QuanLyKhoSaches" />
+      <End Role="QuanLyMuonTra" EntitySet="QuanLyMuonTras" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ThongKe_MaSach" Association="Self.FK_ThongKe_MaSach">
+      <End Role="QuanLyKhoSach" EntitySet="QuanLyKhoSaches" />
+      <End Role="ThongKe" EntitySet="ThongKes" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>
